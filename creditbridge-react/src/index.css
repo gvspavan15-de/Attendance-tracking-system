@@ -1,0 +1,33 @@
+:root{--bg:#F3F6F8;--page:#F5EEDA;--sf:#fff;--ink:#102A3A;--mu:#58697A;--ln:#D5DEE5;--tl:#0B7A85;--ok:#1B7F4B;--okb:#D9F1E3;--bad:#B3261E;--badb:#FADDDA;--wn:#7A4A00;--wnb:#FBEBCF;--tb:#DDF1F3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{background:var(--page);color-scheme:light;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 system-ui,"Segoe UI",sans-serif}
+h1,h2,h3{margin:.3em 0 .5em;line-height:1.2}h1{font-size:1.6rem}h2{font-size:1.2rem}h3{font-size:1.02rem}
+.top{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:10px 20px;background:var(--sf);border-bottom:1px solid var(--ln)}
+.brand{color:var(--tl);font-size:1.2rem;font-weight:700}
+.tabs{display:flex;gap:4px;flex-wrap:wrap;padding:8px 20px;background:var(--sf);border-bottom:1px solid var(--ln)}
+.tabs button{background:none;color:var(--mu);margin:0}.tabs button.on{background:var(--tl);color:var(--bg)}
+.wrap{max-width:1100px;margin:0 auto;padding:20px}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:16px;margin-bottom:14px}.inner{background:var(--bg)}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}.list .card{margin:0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:12px 0}.stat b{display:block;font-size:1.7rem}.stat span{color:var(--mu);font-size:.85rem}
+label{display:block;font-weight:600;font-size:.88rem;margin:9px 0}
+input,select,textarea{width:100%;padding:9px 10px;margin-top:4px;border:1px solid var(--ln);border-radius:8px;font:inherit;background:var(--sf);color:var(--ink)}
+input[type=checkbox]{width:auto;margin-right:6px}
+button{background:var(--tl);color:var(--bg);border:0;border-radius:8px;padding:9px 14px;font:600 .92rem inherit;cursor:pointer;margin:6px 6px 0 0}
+button.g{background:none;color:var(--ink);border:1px solid var(--ln)}button.d{background:none;color:var(--bad);border:1px solid var(--ln)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--tl);outline-offset:2px}
+.msg{padding:10px 12px;border-radius:8px;margin:10px 0}.msg.ok{background:var(--okb);color:var(--ok)}.msg.bad{background:var(--badb);color:var(--bad)}.msg.wn{background:var(--wnb);color:var(--wn)}
+.mu{color:var(--mu)}small{color:var(--mu)}
+a.btn{display:inline-block;background:var(--tl);color:var(--bg);border-radius:8px;padding:9px 14px;font:600 .92rem system-ui;text-decoration:none;margin:6px 6px 0 0}
+.p-sent,.p-present,.p-excused,.p-saved{background:var(--okb);color:var(--ok)}.p-absent,.p-not_excused{background:var(--badb);color:var(--bad)}.p-awaiting,.p-explained{background:var(--wnb);color:var(--wn)}
+.pill{display:inline-block;background:var(--tb);color:var(--tl);border-radius:20px;padding:2px 10px;font-size:.78rem;font-weight:600}
+.p-verified,.p-pass,.p-approved,.p-admin_approved,.p-final,.p-llm,.p-ok{background:var(--okb);color:var(--ok)}
+.p-rejected,.p-fail,.p-admin_rejected,.p-faculty_rejected,.p-behind{background:var(--badb);color:var(--bad)}
+.p-manual_review,.p-unknown,.p-pending,.p-submitted,.p-draft,.p-rules,.p-requested,.p-faculty_approved{background:var(--wnb);color:var(--wn)}
+.br{display:grid;grid-template-columns:120px 1fr 42px;gap:8px;align-items:center;font-size:.85rem;margin:4px 0}.bar{height:10px;background:var(--ln);border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--tl)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.auth{min-height:100vh;display:grid;place-items:center;padding:20px}.auth .card{width:100%;max-width:460px}
+table{width:100%;border-collapse:collapse;font-size:.88rem}th,td{text-align:left;padding:6px;border-bottom:1px solid var(--ln);vertical-align:top}.sc{overflow-x:auto}
+details{margin-top:8px}summary{cursor:pointer;font-weight:600}
+@media(max-width:700px){.g2{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
